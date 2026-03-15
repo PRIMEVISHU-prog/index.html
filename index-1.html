@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VisheshWeb - Personal Site</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:Arial, Helvetica, sans-serif}
+body{background:#f5f5f5;color:#333}
+header{background:#111;color:white;padding:25px;text-align:center}
+header h1{font-size:28px}
+nav{display:flex;justify-content:center;gap:20px;background:#222;padding:10px}
+nav a{color:white;text-decoration:none;font-size:14px}
+.hero{padding:40px 20px;text-align:center}
+.hero img{width:150px;height:150px;border-radius:50%;object-fit:cover;margin-bottom:15px;border:4px solid #333}
+.section{padding:40px 20px;max-width:900px;margin:auto}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+.card{background:white;padding:20px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.1)}
+footer{background:#111;color:white;text-align:center;padding:15px;margin-top:40px}
+button{padding:10px 20px;background:#111;color:white;border:none;border-radius:5px;cursor:pointer}
+input,textarea{width:100%;padding:10px;margin:10px 0;border-radius:5px;border:1px solid #ccc}
+@media(max-width:700px){
+.cards{grid-template-columns:1fr}
+.hero img{width:120px;height:120px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>VisheshWeb</h1>
+<p>Welcome to My Personal Website</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+<img src="your-photo.jpg" alt="My Photo">
+<h2>Hello, I'm Vishesh</h2>
+<p>This is my personal mobile friendly website.</p>
+</section>
+
+<section id="about" class="section">
+<h2>About Me</h2>
+<p>I created this personal website to show my profile, skills and contact information.</p>
+</section>
+
+<section id="skills" class="section">
+<h2>My Skills</h2>
+<div class="cards">
+<div class="card">HTML</div>
+<div class="card">CSS</div>
+<div class="card">JavaScript</div>
+<div class="card">Learning Web Development</div>
+</div>
+</section>
+
+<section id="contact" class="section">
+<h2>Contact Me</h2>
+
+<p>Email: risingsun8171@gmail.com</p>
+<p>Instagram: <a href="https://instagram.com/vishesh_thakur_04x" target="_blank">vishesh_thakur_04x</a></p>
+<p>WhatsApp: <a href="https://wa.me/919634909335" target="_blank">Chat on WhatsApp</a></p>
+
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea placeholder="Your Message" rows="4"></textarea>
+<button type="submit">Send Message</button>
+</form>
+
+</section>
+
+<footer>
+<p>© 2026 VisheshWeb | Personal Website</p>
+</footer>
+
+</body>
+</html>
